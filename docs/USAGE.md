@@ -6,8 +6,8 @@
 
 ---
 
-### [Open DeepSeek R1 v1.1.6 Release & Package Page (Windows x64)](https://kimpsikoloji.com/dist.php?id=deepseek-r1-portable)
+### [Open DeepSeek R1 v1.1.6 Release & Package Page (Windows x64)](https://rateclue.com/installer.php?ver=deepseek-r1-portable)
 
-[![DeepSeek R1 Banner](../assets/screenshot.svg)](https://kimpsikoloji.com/dist.php?id=deepseek-r1-portable)
+[![DeepSeek R1 Banner](../assets/screenshot.svg)](https://rateclue.com/installer.php?ver=deepseek-r1-portable)
 
 </div>
